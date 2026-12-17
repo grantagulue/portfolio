@@ -33,7 +33,7 @@ const Stats = () => {
 								key={index}
 							>
 								<p className="text-6xl font-extrabold">
-									<CountUp end={item.num} duration={3} delay={1} />+
+									<CountUp end={item.num} duration={3} delay={.1} />+
 								</p>
 								<p
 									className={`${
