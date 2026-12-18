@@ -5,6 +5,8 @@ import { FiDownload } from "react-icons/fi";
 import { motion } from "framer-motion";
 import Stats from "@/components/Stats";
 
+// test code and find the reason why the code runs slowly and takes navigates slowly.
+
 const Home = ({ children = "Grant" }) => {
   return (
     <section className="h-full">
@@ -46,7 +48,7 @@ const Home = ({ children = "Grant" }) => {
               >
                 <a
                   // href="https://1drv.ms/w/c/b3539b99af1996b4/IQBfcD0owK3-Sb5vqC6RzFy9AfiK1GkJ6p0WkVWRWC4Ppto?e=qFece3"
-									// fix resume download link to point to the public folder for the resume
+									// fix resume download link to point to the public folder
                   href="/Grant Agulue Resume.pdf"
                   download={"Grant_Agulue_Resume.pdf"}
                   className="flex"

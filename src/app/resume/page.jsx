@@ -34,7 +34,7 @@ const experience = {
       duration: "2023",
     },
     {
-      company: "Intermen",
+      company: "Intermen", // change this to aptech and update the desc and links to work
       position: "Frontend Developer",
       duration: "2024",
     },
@@ -97,7 +97,7 @@ const skills = {
       icon: <SiNextdotjs />,
       name: "next.js",
     },
-  ],
+  ], // create a seperate file for array data
 };
 const Resume = () => {
   return (
